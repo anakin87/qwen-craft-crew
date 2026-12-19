@@ -1,0 +1,20 @@
+[project]
+name = "qwen-craft-crew"
+version = "0.1.0"
+description = "Training a small swarm of agents with GRPO to build together in a workshop"
+requires-python = ">=3.12"
+dependencies = ["datasets", "httpx", "huggingface_hub==2.5.0", "transformers==5.22.0", "jinja2>=3.1"]
+
+[dependency-groups]
+gpu = [
+    "vllm==0.34.0 ; sys_platform == 'linux' and platform_machine == 'x86_64'",
+    "trl[vllm,kernels,peft] ; sys_platform == 'linux' and platform_machine == 'x86_64'",
+    "trackio==0.45.1",
+]
+
+[tool.uv]
+package = false
+
+[tool.uv.sources]
+# Use the exact TRL revision used to train Qwen Craft Crew.
+trl = { git = "https://github.com/huggingface/trl.git", rev = "5079171f2deaf1bd7ff173c1ba66a152e909fa73" }
