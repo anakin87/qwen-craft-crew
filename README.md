@@ -4,20 +4,24 @@ I trained a small swarm of agents to work together in an artisanal workshop. Eac
 
 All three agents share the same model, Qwen3 4B Instruct 2507. After training with GRPO, the crew went from completing **36% of test orders to 78%** and developed some interesting communication and collaboration patterns.
 
-https://github.com/user-attachments/assets/964731e9-432e-45aa-b171-94264ae8e085
+[![Three agents work together to build a chair and a shelf. Play the full replay.](assets/video.webp)](assets/video.mp4)
 
 📝 [Read the full story in my blog post](https://huggingface.co/blog/anakin87/qwen-craft-crew)
 
 🤗 [Trained model](https://huggingface.co/anakin87/Qwen-Craft-Crew-4B) · [Dataset](https://huggingface.co/datasets/anakin87/craft-crew-orders) · [Test traces](https://huggingface.co/datasets/anakin87/qwen-craft-crew-test-traces) · [Training dashboard](https://huggingface.co/spaces/anakin87/Qwen-Craft-Crew-4B-Trackio)
 
-🧷 Table of contents
+**In this README**
 
 - [The experiment](#the-experiment)
 - [A tour of the code](#a-tour-of-the-code)
+  - [Inside a game](#inside-a-game)
 - [Using this repo](#using-this-repo)
   - [Setup](#setup)
   - [Evaluation](#evaluation)
+    - [Evaluate a base model](#evaluate-a-base-model)
+    - [Evaluate the trained model](#evaluate-the-trained-model)
   - [Training](#training)
+- [Acknowledgements](#acknowledgements)
 
 ## The experiment
 
