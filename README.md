@@ -4,7 +4,7 @@ I trained a small swarm of agents to work together in an artisanal workshop. Eac
 
 All three agents share the same model, Qwen3 4B Instruct 2507. After training with GRPO, the crew went from completing **36% of test orders to 78%** and developed some interesting communication and collaboration patterns.
 
-[![Three agents exchange materials and craft the requested items](assets/replay.gif)](assets/video.mp4)
+https://github.com/user-attachments/assets/964731e9-432e-45aa-b171-94264ae8e085
 
 📝 [Read the full story in my blog post](https://huggingface.co/blog/anakin87/qwen-craft-crew)
 
